@@ -3,10 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="IT Intern @ EcoShop — job scopes and step-by-step guides." />
-    <title>EcoShop IT Intern — Home</title>
+    <title>IT Intern Guides</title>
 
-    <link rel="icon" href="assets/img/favicon.png" />
     <link rel="stylesheet" href="assets/css/style.css" />
     <script defer src="assets/js/main.js"></script>
   </head>
@@ -19,87 +17,70 @@
         <div class="brand">
           <div class="logo" aria-hidden="true">E</div>
           <div class="brand-text">
-            <p class="brand-title">EcoShop IT Intern</p>
-            <p class="brand-subtitle">Job scopes • steps • notes</p>
+            <p class="brand-title">EcoShop</p>
+            <p class="brand-subtitle">IT Intern</p>
           </div>
         </div>
 
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-          <span class="sr-only">Toggle navigation</span>
-          ☰
-        </button>
-
-        <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <nav class="site-nav" aria-label="Primary">
           <a class="nav-link" href="index.html" aria-current="page">Home</a>
-          <a class="nav-link" href="scopes/index.html">Job Scopes</a>
-          <a class="nav-link" href="#about">About</a>
         </nav>
       </div>
     </header>
 
     <main id="main" class="container">
-      <section class="hero">
-        <div>
-          <h1>Step-by-step guides for my EcoShop internship</h1>
-          <p class="lead">
-            A personal knowledge base for tasks like onboarding, troubleshooting, deployments, and documentation.
-          </p>
-          <div class="actions">
-            <a class="btn" href="scopes/index.html">View Job Scopes</a>
-            <a class="btn btn-ghost" href="#about">About this site</a>
-          </div>
+      <section class="page-header">
+        <h1>Step-by-step Guides for IT Intern</h1>
+
+        <!-- Category Filters -->
+        <div class="filter-bar" role="toolbar" aria-label="Guide categories">
+          <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="printer">Printer</button>
+          <button class="filter-btn" type="button" data-filter="hardware">Hardware</button>
+          <button class="filter-btn" type="button" data-filter="software">Software Install</button>
+          <button class="filter-btn" type="button" data-filter="network">Network</button>
         </div>
-
-        <aside class="card">
-          <h2 class="card-title">Quick Notes</h2>
-          <ul class="list">
-            <li>Keep guides short and repeatable</li>
-            <li>Use checklists for steps</li>
-            <li>Add screenshots later (assets/img)</li>
-          </ul>
-        </aside>
       </section>
 
-      <section class="grid">
-        <article class="card">
-          <h2 class="card-title">Onboarding</h2>
-          <p>Account setup, access requests, basic tooling.</p>
-          <a class="link" href="scopes/onboarding.html">Open guide →</a>
+      <!-- Guides -->
+      <section class="grid" id="guidesGrid" aria-label="Guides list">
+        <!-- Example cards (replace later) -->
+        <article class="card guide-card" data-category="printer">
+          <h2 class="card-title">Add Network Printer (Windows)</h2>
+          <p class="muted">Printer</p>
+          <a class="link" href="#">Open →</a>
         </article>
 
-        <article class="card">
-          <h2 class="card-title">Troubleshooting</h2>
-          <p>Common issues, diagnosis flow, escalation details.</p>
-          <a class="link" href="scopes/troubleshooting.html">Open guide →</a>
+        <article class="card guide-card" data-category="hardware">
+          <h2 class="card-title">Replace RAM + Basic Check</h2>
+          <p class="muted">Hardware</p>
+          <a class="link" href="#">Open →</a>
         </article>
 
-        <article class="card">
-          <h2 class="card-title">Deployments</h2>
-          <p>Basic deploy steps, checks, rollback notes.</p>
-          <a class="link" href="scopes/deployments.html">Open guide →</a>
+        <article class="card guide-card" data-category="software">
+          <h2 class="card-title">Install Microsoft Office</h2>
+          <p class="muted">Software Install</p>
+          <a class="link" href="#">Open →</a>
         </article>
-      </section>
 
-      <section id="about" class="card section">
-        <h2 class="card-title">About</h2>
-        <p>
-          This site is built with plain HTML/CSS/JS so it’s easy to host on GitHub Pages and maintain from VS Code.
-        </p>
-        <p class="muted">
-          Tip: Keep sensitive internal info out of public repos (credentials, internal URLs, customer data).
-        </p>
+        <article class="card guide-card" data-category="network">
+          <h2 class="card-title">Fix “No Internet” (Basic Steps)</h2>
+          <p class="muted">Network</p>
+          <a class="link" href="#">Open →</a>
+        </article>
+
+        <article class="card guide-card" data-category="printer">
+          <h2 class="card-title">Printer Offline Troubleshooting</h2>
+          <p class="muted">Printer</p>
+          <a class="link" href="#">Open →</a>
+        </article>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© <span id="year"></span> EcoShop IT Intern</p>
-        <p class="muted">Built with VS Code + GitHub Pages</p>
+        <p>© <span id="year"></span></p>
       </div>
     </footer>
   </body>
-<<<<<<< HEAD
 </html>
-=======
-</html>
->>>>>>> 51b036fd9052a794192de0a98389212325c49d14
