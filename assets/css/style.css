@@ -268,6 +268,31 @@ input:focus-visible {
   color: var(--muted);
 }
 
+/* Filter bar */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.filter-btn {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.filter-btn.is-active {
+  background: rgba(88, 153, 255, 0.22);
+}
+
 /* ==========
    Docs layout
    ========== */
@@ -391,3 +416,4 @@ pre {
     display: flex;
   }
 }
+
